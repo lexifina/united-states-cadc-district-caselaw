@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the District of Columbia Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the District of Columbia Circuit, United States, which global-law reads at `united-states/cadc-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the District of Columbia Circuit, United States, which global-law reads at `united-states/federal/cadc-district/caselaw/`.
 
 Every published opinion of the federal district courts of the District of Columbia Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 27,778 decisions from 1801-01-01 to the end of the source (F. Supp. 2d, F. Supp., F. Supp. 3d, F. Cas., D.C., F.R.D., F.2d, F., F.3d, B.R., F. App'x, Ohio Law Abs. and 1 more).
